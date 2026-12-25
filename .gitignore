@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Pipeline outputs and logs (regenerated per run)
+output/
+logs/*.log
+
+# Web application project workspaces (user data)
+Projects/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Webapp login (session secret + hashed user credentials — local only)
+config/.webapp_session_secret
+config/webapp_users.json
